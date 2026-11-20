@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <rect width="400" height="400" rx="20" fill="#fef9c3"/>
+  <rect x="90" y="130" width="220" height="180" rx="14" fill="#fde047" stroke="#eab308" stroke-width="4"/>
+  <circle cx="140" cy="190" r="14" fill="#ffffff"/>
+  <circle cx="260" cy="190" r="14" fill="#ffffff"/>
+  <circle cx="200" cy="250" r="16" fill="#ffffff"/>
+  <rect x="130" y="70" width="140" height="80" rx="10" fill="#fef08a" stroke="#eab308" stroke-width="3"/>
+  <text x="200" y="360" text-anchor="middle" font-family="sans-serif" font-weight="700" font-size="14" fill="#a16207">Laste Öko-Puuvill Voodipesu</text>
+</svg>

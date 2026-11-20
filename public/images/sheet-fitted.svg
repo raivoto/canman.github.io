@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <rect width="400" height="400" rx="20" fill="#f0f9ff"/>
+  <rect x="80" y="120" width="240" height="160" rx="24" fill="#0284c7" stroke="#0369a1" stroke-width="4"/>
+  <rect x="95" y="135" width="210" height="130" rx="16" fill="#38bdf8"/>
+  <text x="200" y="340" text-anchor="middle" font-family="sans-serif" font-weight="700" font-size="14" fill="#0369a1">Kummiga Voodilina</text>
+</svg>

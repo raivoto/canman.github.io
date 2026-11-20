@@ -1,177 +1,135 @@
 {
-  "lauarvuti-osad-kasut": {
-    "name": "Lauarvuti osad kasut.",
-    "slug": "lauarvuti-osad-kasut",
+  "soe-ja-trikoopesu": {
+    "name": "Soe Pesu & Trikoopesu",
+    "slug": "soe-ja-trikoopesu",
     "subcategories": [
       {
-        "name": "Protsessor PC",
-        "slug": "protsessor-pc",
-        "count": 3,
-        "file": "lauarvuti-osad-kasut/protsessor-pc.json",
-        "slugPath": "lauarvuti-osad-kasut/protsessor-pc"
-      },
-      {
-        "name": "Combo",
-        "slug": "combo",
-        "count": 1,
-        "file": "lauarvuti-osad-kasut/combo.json",
-        "slugPath": "lauarvuti-osad-kasut/combo"
-      },
-      {
-        "name": "Emaplaat",
-        "slug": "emaplaat",
-        "count": 1,
-        "file": "lauarvuti-osad-kasut/emaplaat.json",
-        "slugPath": "lauarvuti-osad-kasut/emaplaat"
-      },
-      {
-        "name": "PC3",
-        "slug": "pc3",
-        "count": 3,
-        "file": "lauarvuti-osad-kasut/m-lu-dimm/pc3.json",
-        "slugPath": "lauarvuti-osad-kasut/m-lu-dimm/pc3"
-      },
-      {
-        "name": "PC4",
-        "slug": "pc4",
-        "count": 1,
-        "file": "lauarvuti-osad-kasut/m-lu-dimm/pc4.json",
-        "slugPath": "lauarvuti-osad-kasut/m-lu-dimm/pc4"
-      },
-      {
-        "name": "PC2",
-        "slug": "pc2",
-        "count": 1,
-        "file": "lauarvuti-osad-kasut/m-lu-dimm/pc2.json",
-        "slugPath": "lauarvuti-osad-kasut/m-lu-dimm/pc2"
-      }
-    ]
-  },
-  "monitorid": {
-    "name": "Monitorid",
-    "slug": "monitorid",
-    "subcategories": [
-      {
-        "name": "Monitorid 22ï¿½-25ï¿½",
-        "slug": "monitorid-22-25",
-        "count": 2,
-        "file": "monitorid/monitorid-22-25.json",
-        "slugPath": "monitorid/monitorid-22-25"
-      }
-    ]
-  },
-  "printerid-toonerid": {
-    "name": "Printerid, toonerid",
-    "slug": "printerid-toonerid",
-    "subcategories": [
-      {
-        "name": "Laserprinter",
-        "slug": "laserprinter",
-        "count": 1,
-        "file": "printerid-toonerid/laserprinter.json",
-        "slugPath": "printerid-toonerid/laserprinter"
-      },
-      {
-        "name": "Tooner laserprindile",
-        "slug": "tooner-laserprindile",
-        "count": 3,
-        "file": "printerid-toonerid/tooner-laserprindile.json",
-        "slugPath": "printerid-toonerid/tooner-laserprindile"
-      },
-      {
-        "name": "Toonerid, tindid",
-        "slug": "toonerid-tindid",
-        "count": 1,
-        "file": "printerid-toonerid/toonerid-tindid.json",
-        "slugPath": "printerid-toonerid/toonerid-tindid"
-      }
-    ]
-  },
-  "desktop-kasutatud": {
-    "name": "Desktop kasutatud",
-    "slug": "desktop-kasutatud",
-    "subcategories": [
-      {
-        "name": "used, 3-gen",
-        "slug": "used-3-gen",
+        "name": "Soe pesu & Termopesu",
+        "slug": "soe-pesu",
         "count": 4,
-        "file": "desktop-kasutatud/used-3-gen.json",
-        "slugPath": "desktop-kasutatud/used-3-gen"
+        "file": "soe-ja-trikoopesu/soe-pesu.json",
+        "slugPath": "soe-ja-trikoopesu/soe-pesu"
       },
       {
-        "name": "used, 2-gen",
-        "slug": "used-2-gen",
+        "name": "Trikoopesu & Alusrõivad",
+        "slug": "trikoopesu",
+        "count": 2,
+        "file": "soe-ja-trikoopesu/trikoopesu.json",
+        "slugPath": "soe-ja-trikoopesu/trikoopesu"
+      }
+    ]
+  },
+  "spordiroivad": {
+    "name": "Spordirõivad & Aktiivrõivad",
+    "slug": "spordiroivad",
+    "subcategories": [
+      {
+        "name": "Kompressioon & Funktsionaalpesu",
+        "slug": "kompressioon-ja-jooks",
+        "count": 2,
+        "file": "spordiroivad/kompressioon-ja-jooks.json",
+        "slugPath": "spordiroivad/kompressioon-ja-jooks"
+      },
+      {
+        "name": "Treeningriided & Retuusid",
+        "slug": "treeningriided",
+        "count": 1,
+        "file": "spordiroivad/treeningriided.json",
+        "slugPath": "spordiroivad/treeningriided"
+      }
+    ]
+  },
+  "oemblusteenused": {
+    "name": "Tootmine & Alltöövõtt",
+    "slug": "oemblusteenused",
+    "subcategories": [
+      {
+        "name": "Seeriatootmine & Alltöövõtt",
+        "slug": "seeriatootmine-ja-allhange",
+        "count": 4,
+        "file": "oemblusteenused/seeriatootmine-ja-allhange.json",
+        "slugPath": "oemblusteenused/seeriatootmine-ja-allhange"
+      },
+      {
+        "name": "Eritellimusõmblus",
+        "slug": "eritellimusoomblus",
+        "count": 2,
+        "file": "oemblusteenused/eritellimusoomblus.json",
+        "slugPath": "oemblusteenused/eritellimusoomblus"
+      },
+      {
+        "name": "Tolmukottide hulgitellimused",
+        "slug": "tolmukotid-hulgi",
+        "count": 2,
+        "file": "oemblusteenused/tolmukotid-hulgi.json",
+        "slugPath": "oemblusteenused/tolmukotid-hulgi"
+      }
+    ]
+  },
+  "koogitekstiil": {
+    "name": "Köögikomplektid & Tekstiil",
+    "slug": "koogitekstiil",
+    "subcategories": [
+      {
+        "name": "Pajalapid & Kindad",
+        "slug": "koogikomplektid",
+        "count": 4,
+        "file": "koogitekstiil/koogikomplektid.json",
+        "slugPath": "koogitekstiil/koogikomplektid"
+      },
+      {
+        "name": "Põlled & Rätikud",
+        "slug": "polled-ja-ratikud",
+        "count": 2,
+        "file": "koogitekstiil/polled-ja-ratikud.json",
+        "slugPath": "koogitekstiil/polled-ja-ratikud"
+      }
+    ]
+  },
+  "kodutekstiil": {
+    "name": "Kodutekstiil & Kardinad",
+    "slug": "kodutekstiil",
+    "subcategories": [
+      {
+        "name": "Voodipesukomplektid",
+        "slug": "voodipesukomplektid",
+        "count": 4,
+        "file": "kodutekstiil/voodipesukomplektid.json",
+        "slugPath": "kodutekstiil/voodipesukomplektid"
+      },
+      {
+        "name": "Linad & Padjapüürid",
+        "slug": "linad-ja-padjapuurid",
         "count": 3,
-        "file": "desktop-kasutatud/used-2-gen.json",
-        "slugPath": "desktop-kasutatud/used-2-gen"
+        "file": "kodutekstiil/linad-ja-padjapuurid.json",
+        "slugPath": "kodutekstiil/linad-ja-padjapuurid"
       },
       {
-        "name": "used, 4-gen",
-        "slug": "used-4-gen",
+        "name": "Laudlinad & Linikud",
+        "slug": "laudlinad-ja-koogitekstiil",
         "count": 2,
-        "file": "desktop-kasutatud/used-4-gen.json",
-        "slugPath": "desktop-kasutatud/used-4-gen"
-      },
-      {
-        "name": "used, 7-gen",
-        "slug": "used-7-gen",
-        "count": 2,
-        "file": "desktop-kasutatud/used-7-gen.json",
-        "slugPath": "desktop-kasutatud/used-7-gen"
-      },
-      {
-        "name": "used, 6-gen",
-        "slug": "used-6-gen",
-        "count": 1,
-        "file": "desktop-kasutatud/used-6-gen.json",
-        "slugPath": "desktop-kasutatud/used-6-gen"
+        "file": "kodutekstiil/laudlinad-ja-koogitekstiil.json",
+        "slugPath": "kodutekstiil/laudlinad-ja-koogitekstiil"
       }
     ]
   },
-  "laptops-used": {
-    "name": "Laptops used",
-    "slug": "laptops-used",
+  "kardinad": {
+    "name": "Kardinad",
+    "slug": "kardinad",
     "subcategories": [
       {
-        "name": "Laptop 14",
-        "slug": "laptop-14",
+        "name": "Külgkardinad",
+        "slug": "kulgkardinad",
         "count": 2,
-        "file": "laptops-used/laptop-14.json",
-        "slugPath": "laptops-used/laptop-14"
+        "file": "kardinad/kulgkardinad.json",
+        "slugPath": "kardinad/kulgkardinad"
       },
       {
-        "name": "Laptop 12-13 used",
-        "slug": "laptop-12-13-used",
-        "count": 6,
-        "file": "laptops-used/laptop-12-13-used.json",
-        "slugPath": "laptops-used/laptop-12-13-used"
-      },
-      {
-        "name": "Laptop 15 used",
-        "slug": "laptop-15-used",
-        "count": 2,
-        "file": "laptops-used/laptop-15-used.json",
-        "slugPath": "laptops-used/laptop-15-used"
-      },
-      {
-        "name": "Laptop 14 used",
-        "slug": "laptop-14-used",
-        "count": 2,
-        "file": "laptops-used/laptop-14-used.json",
-        "slugPath": "laptops-used/laptop-14-used"
-      }
-    ]
-  },
-  "laptops": {
-    "name": "Laptops",
-    "slug": "laptops",
-    "subcategories": [
-      {
-        "name": "Laptop 14ï¿½",
-        "slug": "laptop-14",
+        "name": "Tüllkardinad",
+        "slug": "tullkardinad",
         "count": 1,
-        "file": "laptops/laptop-14.json",
-        "slugPath": "laptops/laptop-14"
+        "file": "kardinad/tullkardinad.json",
+        "slugPath": "kardinad/tullkardinad"
       }
     ]
   }

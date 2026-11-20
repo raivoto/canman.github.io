@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <rect width="400" height="400" rx="20" fill="#1c1917"/>
+  <path d="M 140 100 Q 200 120 260 100 L 320 180 L 290 200 L 260 160 L 260 270 L 140 270 L 140 160 L 110 200 L 80 180 Z" fill="#292524" stroke="#d97706" stroke-width="2"/>
+  <circle cx="200" cy="170" r="25" fill="#78350f"/>
+  <text x="200" y="174" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="bold" fill="#fef3c7">100% MERINO</text>
+  <line x1="170" y1="115" x2="170" y2="270" stroke="#b45309" stroke-dasharray="3,3" stroke-width="1.5"/>
+  <line x1="230" y1="115" x2="230" y2="270" stroke="#b45309" stroke-dasharray="3,3" stroke-width="1.5"/>
+  <path d="M 145 285 L 255 285 L 245 370 L 210 370 L 200 310 L 190 370 L 155 370 Z" fill="#292524" stroke="#d97706" stroke-width="1.5"/>
+  <text x="200" y="390" text-anchor="middle" font-family="sans-serif" font-weight="bold" font-size="13" fill="#f59e0b">Meriinovillane Soe Pesu</text>
+</svg>

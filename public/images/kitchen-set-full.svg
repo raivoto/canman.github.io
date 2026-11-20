@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <rect width="400" height="400" rx="20" fill="#f0fdf4"/>
+  <!-- Apron -->
+  <path d="M 160 80 L 240 80 L 240 130 L 290 190 L 260 330 L 140 330 L 110 190 L 160 130 Z" fill="#059669" stroke="#047857" stroke-width="4"/>
+  <rect x="160" y="230" width="80" height="60" rx="6" fill="#34d399" stroke="#047857" stroke-width="2"/>
+  <path d="M 180 80 C 180 40 220 40 220 80" fill="none" stroke="#047857" stroke-width="4"/>
+  <!-- Mitt -->
+  <path d="M 280 200 C 280 180 300 160 320 160 C 335 160 345 170 345 190 L 345 270 L 280 270 Z" fill="#10b981" stroke="#047857" stroke-width="3"/>
+  <!-- Potholder -->
+  <rect x="60" y="220" width="70" height="70" rx="8" fill="#10b981" stroke="#047857" stroke-width="3"/>
+  <circle cx="95" cy="255" r="14" fill="#a7f3d0"/>
+  <text x="200" y="380" text-anchor="middle" font-family="sans-serif" font-weight="700" font-size="14" fill="#065f46">Chef Master Täiskomplekt</text>
+</svg>

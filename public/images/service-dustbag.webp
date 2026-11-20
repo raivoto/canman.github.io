@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <rect width="400" height="400" rx="20" fill="#f8fafc"/>
+  <!-- Background subtle package/boxes stack -->
+  <rect x="60" y="80" width="180" height="220" rx="8" fill="#e2e8f0" stroke="#cbd5e1" stroke-width="3" stroke-dasharray="6 4" opacity="0.6"/>
+  <!-- Main Industrial Dust Bag -->
+  <path d="M 120 120 L 300 100 L 340 310 L 150 330 Z" fill="#ffffff" stroke="#94a3b8" stroke-width="4"/>
+  <!-- Bag pleats / folds -->
+  <line x1="180" y1="113" x2="210" y2="322" stroke="#cbd5e1" stroke-width="2"/>
+  <line x1="240" y1="107" x2="275" y2="316" stroke="#cbd5e1" stroke-width="2"/>
+  <!-- Cardboard / Plastic Flange / Collar -->
+  <polygon points="160,160 250,150 260,210 170,220" fill="#d97706" stroke="#b45309" stroke-width="3" rx="4"/>
+  <ellipse cx="210" cy="185" rx="26" ry="18" fill="#1e293b" stroke="#0f172a" stroke-width="2"/>
+  <circle cx="210" cy="185" r="12" fill="#334155"/>
+  <!-- Rubber seal lip -->
+  <ellipse cx="210" cy="185" rx="23" ry="15" fill="none" stroke="#f59e0b" stroke-width="2"/>
+  <!-- Multi-layer fleece badge / indicator -->
+  <g transform="translate(240, 260)">
+    <rect width="110" height="45" rx="10" fill="#0284c7" stroke="#0369a1" stroke-width="2"/>
+    <text x="55" y="22" font-family="system-ui, sans-serif" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle">HULGITELIMUS</text>
+    <text x="55" y="36" font-family="system-ui, sans-serif" font-size="9" font-weight="600" fill="#bae6fd" text-anchor="middle">Partiid alates 50 tk</text>
+  </g>
+  <!-- Quality stamp -->
+  <g transform="translate(80, 270)">
+    <circle cx="25" cy="25" r="22" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+    <text x="25" y="24" font-family="system-ui, sans-serif" font-size="8" font-weight="bold" fill="#92400e" text-anchor="middle">FILTER</text>
+    <text x="25" y="34" font-family="system-ui, sans-serif" font-size="8" font-weight="bold" fill="#92400e" text-anchor="middle">PRO</text>
+  </g>
+</svg>

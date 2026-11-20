@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <rect width="400" height="400" rx="20" fill="#fef2f2"/>
+  <!-- Oven Mitt with Nordic Floral pattern -->
+  <path d="M 120 330 L 120 220 C 120 180 150 140 180 130 C 205 120 230 140 235 170 C 255 170 270 190 270 215 C 270 230 255 245 235 245 L 235 330 Z" fill="#e11d48" stroke="#be123c" stroke-width="4"/>
+  <!-- Cuff -->
+  <rect x="110" y="320" width="135" height="30" rx="8" fill="#fda4af" stroke="#be123c" stroke-width="3"/>
+  <!-- Nordic style bold floral petals -->
+  <circle cx="180" cy="190" r="18" fill="#1e293b"/>
+  <circle cx="180" cy="165" r="12" fill="#fff1f2"/>
+  <circle cx="200" cy="180" r="12" fill="#fff1f2"/>
+  <circle cx="195" cy="205" r="12" fill="#fff1f2"/>
+  <circle cx="165" cy="205" r="12" fill="#fff1f2"/>
+  <circle cx="160" cy="180" r="12" fill="#fff1f2"/>
+  <!-- Potholder 1 -->
+  <rect x="230" y="220" width="130" height="130" rx="14" fill="#fb7185" stroke="#be123c" stroke-width="4"/>
+  <circle cx="295" cy="285" r="28" fill="#e11d48"/>
+  <circle cx="295" cy="285" r="12" fill="#1e293b"/>
+  <!-- Hanging Loop -->
+  <path d="M 230 220 Q 215 205 230 195 Q 245 205 230 220" fill="none" stroke="#be123c" stroke-width="3"/>
+  <text x="200" y="380" text-anchor="middle" font-family="sans-serif" font-weight="700" font-size="14" fill="#881337">Nordic Flora Köögikomplekt</text>
+</svg>

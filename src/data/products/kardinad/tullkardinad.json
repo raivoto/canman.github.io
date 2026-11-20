@@ -1,0 +1,26 @@
+[
+  {
+    "id": "kardin-03",
+    "sku": "RI-TK-01",
+    "title": "Valged Tüllkardinad Plisseerpaelaga (300x260)",
+    "name": "Valged Tüllkardinad Plisseerpaelaga (300x260)",
+    "slug": "valged-tullkardinad-plisseerpaelaga-300x260",
+    "brand": "Ruston",
+    "price": 35,
+    "regularPrice": 42,
+    "category": "Kardinad",
+    "categories": "Kardinad>Tüllkardinad",
+    "categorySlug": "kardinad/tullkardinad",
+    "categoryL1": "Kardinad",
+    "topCategory": "Kardinad",
+    "categoryL2": "Tüllkardinad",
+    "subCategory": "Tüllkardinad",
+    "image": "/images/curtains-sheer.webp",
+    "images": ["/images/curtains-sheer.webp"],
+    "stock": 15,
+    "condition": "Uus",
+    "imageUrl": "/images/curtains-sheer.webp",
+    "shortSpec": "Õhuline tüllkangas • 300 cm laius x 260 cm kõrgus • Valge",
+    "description": "Klassikaline ja õrn valge päevakardin, mis laseb valguse tuppa, kuid varjab vaadet väljastpoolt. Komplektis pliiatskardinapael ühtlasteks voltideks."
+  }
+]

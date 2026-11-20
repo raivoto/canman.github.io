@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <rect width="400" height="400" rx="20" fill="#09090b"/>
+  <path d="M 140 90 L 260 90 L 245 330 L 210 330 L 200 220 L 190 330 L 155 330 Z" fill="#18181b" stroke="#a1a1aa" stroke-width="2"/>
+  <line x1="170" y1="90" x2="165" y2="330" stroke="#22c55e" stroke-dasharray="4,2" stroke-width="2"/>
+  <line x1="230" y1="90" x2="235" y2="330" stroke="#22c55e" stroke-dasharray="4,2" stroke-width="2"/>
+  <text x="200" y="365" text-anchor="middle" font-family="sans-serif" font-weight="bold" font-size="13" fill="#22c55e">Spordi Kompressioonretuusid</text>
+</svg>

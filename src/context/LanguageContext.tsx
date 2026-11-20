@@ -13,182 +13,176 @@ interface LanguageContextType {
 const translations: Record<Language, Record<string, string>> = {
   et: {
     // Header
-    nav_services: 'IT-Teenused',
-    nav_business: 'Ärikliendile',
+    nav_services: 'Tootmine & Alltöövõtt',
+    nav_business: 'B2B & Seeriaõmblus',
     nav_shop: 'E-Pood',
     nav_pricing: 'Hinnakiri',
     nav_about: 'Meist',
     nav_contact: 'Kontakt',
     nav_cart: 'Korv',
-    search_placeholder: 'Otsi tooteid...',
-    tagline: 'IT-TEENUSED • REMONT • ARVUTID',
-    phone_cta: '+372 5652 062',
-    
+    search_placeholder: 'Otsi: soe pesu, trikoopesu, spordirõivad, alltöövõtt...',
+    tagline: 'TRIKOOPESU • SOE PESU • SPORDIRÕIVAD • TOOTMINE JA ALLTÖÖVÕTT',
+    phone_cta: '+372 655 6000',
+
     // Hero
-    hero_badge: 'USALDUSVÄÄRNE IT-PARTNER TALLINNAS • AASTAST 2004',
-    hero_title_1: 'Professionaalsed ',
-    hero_title_highlight: 'IT-teenused',
-    hero_title_2: ' ja arvutite kiirhooldus',
-    hero_subtitle: 'Arvutipargi lepinguline haldus ettevõtetele, riistvara kiirdiagnostika ja remont Canman töökojas (Lille 14, Tallinn) ning kogenud IT-tehniku väljakutsed kontorisse või koju.',
-    btn_services: 'Vaata IT-teenuseid',
-    btn_business: 'IT-Haldus ärikliendile',
-    btn_shop: 'E-Pood (Arvutid)',
-    
+    hero_badge: 'TRIKOO-, SOOJA PESU JA SPORDIRÕIVASTE TOOTMINE & ALLTÖÖVÕTT • TALLINN',
+    hero_title_1: 'Trikoopesu, soe pesu ja spordirõivad — ',
+    hero_title_highlight: 'tootmine & alltöövõtt',
+    hero_title_2: ' Eestis',
+    hero_subtitle: 'Spetsialiseeritud trikoo- ja sooja pesu (termopesu, meriinovill) ning funktsionaalsete spordiriiete tootmine. Täppis 4-nõela flatlock lameõmblused, seeriaõmbluse allhange brändidele ja spordiklubidele, lisaks Nordic disainiga köögikomplektid. Töökoda: Veerenni 29a, Tallinn.',
+    btn_services: 'Alltöövõtt ja tootmine',
+    btn_business: 'B2B seeriapakkumine',
+    btn_shop: 'Vaata tooteid e-poes',
+
     // Trust pills
-    trust_diag: 'Diagnostika 24h',
-    trust_warranty: 'Ametlik garantii',
-    trust_location: 'Lille 14, Tallinn',
-    trust_callout: 'Tehniku väljakutse',
+    trust_diag: 'Flatlock lameõmblused',
+    trust_warranty: 'Garanteeritud kvaliteet',
+    trust_location: 'Veerenni 29a, Tallinn',
+    trust_callout: 'Kiire tarne üle Eesti',
 
     // Quick Help Box
-    help_title: 'Vajad kohest IT-abi?',
-    help_subtitle: 'Kiire lahendus era- ja äriklientidele',
-    help_badge: 'VALMIS AITAMA',
-    help_name_label: 'Sinu nimi või ettevõte',
-    help_name_placeholder: 'Nt. Jaan Tamm või AS Firma',
-    help_phone_label: 'Telefoninumber *',
-    help_issue_label: 'Mis seadmega või murega on tegemist?',
-    help_issue_placeholder: 'Nt. Sülearvuti ei käivitu, ekraan katki, võrk maas...',
-    help_submit: 'Saada päring & Broneeri IT-tehnik',
-    help_call_text: 'Või helista kohe:',
+    help_title: 'Vajad seeriaõmbluse või alltöövõtu pakkumist?',
+    help_subtitle: 'Võtame vastu spordirõivaste, pesu ja tekstiilide seeriad',
+    help_badge: 'KÜSI PAKKUMIST',
+    help_name_label: 'Sinu nimi või ettevõte / klubi',
+    help_name_placeholder: 'Nt. Spordiklubi OÜ või Eraisik',
+    help_phone_label: 'Telefon või e-post *',
+    help_issue_label: 'Mida soovid toota või tellida?',
+    help_issue_placeholder: 'Nt. 200 kompressioonsärki lameõmblustega, soe pesu partiid, trikoopesu, köögikomplektid...',
+    help_submit: 'Saada tootmispäring meistrile',
+    help_call_text: 'Või võta otse ühendust:',
     help_sending: 'Saadan päringut...',
-    help_send_error: 'Päringu saatmine ebaõnnestus. Palun proovi uuesti või helista meile.',
+    help_send_error: 'Päringu saatmine ebaõnnestus. Palun proovi uuesti või võta meiega ühendust.',
     help_success_title: 'Päring saadeti edukalt!',
-    help_success_body: 'Täname! Meie tehnik võtab teiega ühendust esimesel võimalusel. Kiireloomulise mure korral helistage otse.',
+    help_success_body: 'Täname! Meie tootmisjuht võtab teiega ühendust ja koostab personaalse hinnapakkumise.',
     filter_title: 'Filtrid',
     filter_price: 'Hind',
     filter_min_price: 'Alates (€)',
     filter_max_price: 'Kuni (€)',
-    filter_processor: 'Protsessor',
-    filter_memory: 'Mälu',
-    filter_disk: 'Ketas',
-    filter_operating_system: 'Operatsioonisüsteem',
+    filter_processor: 'Kangas / Materjal',
+    filter_memory: 'Mõõt / Suurus',
+    filter_disk: 'Otstarve',
+    filter_operating_system: 'Kategooria',
     filter_condition: 'Seisukord',
     filter_all: 'Kõik',
-    shop_title: 'CANMAN COMPUTERS',
-    shop_search: 'Otsi tooteid, brände või omadusi...',
+    shop_title: 'RUSTON INVEST TOOTEVALIK',
+    shop_search: 'Otsi soe pesu, spordirõivad, trikoo, tekstiil...',
 
     // Sections
-    sec_services_badge: 'PÕHITEENUSED',
-    sec_services_title: 'Kõik IT-teenused ja arvutiremont ühest kohast',
+    sec_services_badge: 'TOOTMINE JA ALLTÖÖVÕTT',
+    sec_services_title: 'Spordirõivaste, trikoopesu ja tekstiilide seeriatootmine',
     sec_pricing_badge: 'LÄBIPAISTEV HINNASTUS',
-    sec_pricing_title: 'Standardtööde ja IT-Abi Hinnakiri',
-    sec_shop_badge: 'CANMAN E-POOD',
-    sec_shop_title: 'Kontrollitud arvutid, varuosad ja tehnika',
+    sec_pricing_title: 'Õmblustööde ja teenuste näidishinnakiri',
+    sec_shop_badge: 'RUSTON E-POOD',
+    sec_shop_title: 'Soe pesu, spordirõivad, trikoopesu & köögikomplektid',
     sec_about_badge: 'ETTEVÕTTEST',
-    sec_about_title: 'Canman Systems OÜ — 20+ aastat IT-kogemust Tallinnas',
+    sec_about_title: 'Ruston Invest OÜ — 25+ aastat professionaalset tootmiskogemust',
     sec_contact_badge: 'VÕTA ÜHENDUST',
-    sec_contact_title: 'Tule kohale või saada meile päring',
+    sec_contact_title: 'Tule meie töökotta Veerenni 29a või küsi pakkumist',
   },
   en: {
     // Header
-    nav_services: 'IT Services',
-    nav_business: 'For Business',
-    nav_shop: 'Shop',
+    nav_services: 'Production & Subcontracting',
+    nav_business: 'B2B & Batch Sewing',
+    nav_shop: 'E-Shop',
     nav_pricing: 'Price List',
     nav_about: 'About Us',
     nav_contact: 'Contact',
     nav_cart: 'Cart',
-    search_placeholder: 'Search products...',
-    tagline: 'IT SERVICES • REPAIR • COMPUTERS',
-    phone_cta: '+372 5652 062',
+    search_placeholder: 'Search: thermal underwear, activewear, contract manufacturing...',
+    tagline: 'THERMAL UNDERWEAR • ACTIVEWEAR • CONTRACT SEWING & PRODUCTION',
+    phone_cta: '+372 655 6000',
 
     // Hero
-    hero_badge: 'TRUSTED IT PARTNER IN TALLINN • SINCE 2004',
-    hero_title_1: 'Professional ',
-    hero_title_highlight: 'IT Services',
-    hero_title_2: ' & Computer Maintenance',
-    hero_subtitle: 'Contracted IT management for companies, fast hardware diagnostics & repair in Canman workshop (Lille 14, Tallinn), and on-site technician callouts to your office or home.',
-    btn_services: 'View IT Services',
-    btn_business: 'Business IT Support',
-    btn_shop: 'Shop (Computers)',
+    hero_badge: 'ACTIVEWEAR, THERMAL BASE LAYERS & CONTRACT SEWING • TALLINN, ESTONIA',
+    hero_title_1: 'Thermal base layers, activewear & jersey — ',
+    hero_title_highlight: 'manufacturing & subcontracting',
+    hero_title_2: ' in Estonia',
+    hero_subtitle: 'Contract manufacturing for sportswear brands, thermal base layers (Merino wool, technical compression fabrics) with 4-needle flatlock seams. Nordic kitchen sets and custom home textiles. Workshop: Veerenni 29a, Tallinn.',
+    btn_services: 'Contract Manufacturing',
+    btn_business: 'B2B Wholesale Inquiry',
+    btn_shop: 'Browse Catalog',
 
     // Trust pills
-    trust_diag: 'Diagnostics 24h',
-    trust_warranty: 'Official Warranty',
-    trust_location: 'Lille 14, Tallinn',
-    trust_callout: 'On-site Technician',
+    trust_diag: '4-Needle Flatlock Seams',
+    trust_warranty: 'Guaranteed Quality',
+    trust_location: 'Veerenni 29a, Tallinn',
+    trust_callout: 'Fast Delivery Across EU',
 
     // Quick Help Box
-    help_title: 'Need Immediate IT Help?',
-    help_subtitle: 'Fast solution for private & business clients',
-    help_badge: 'READY TO HELP',
-    help_name_label: 'Your name or company',
-    help_name_placeholder: 'E.g. John Doe or Company Ltd',
-    help_phone_label: 'Phone number *',
-    help_issue_label: 'What device or problem are you experiencing?',
-    help_issue_placeholder: 'E.g. Laptop will not boot, broken screen, network down...',
-    help_submit: 'Submit Request & Book Technician',
-    help_call_text: 'Or call directly:',
-    help_sending: 'Sending request...',
-    help_send_error: 'The request could not be sent. Please try again or call us.',
-    help_success_title: 'Your request was sent successfully!',
-    help_success_body: 'Thank you. Our technician will contact you as soon as possible. For urgent help, call us directly.',
+    help_title: 'Need contract manufacturing or custom sewing?',
+    help_subtitle: 'We produce activewear, thermal base layers, and home textiles',
+    help_badge: 'GET A QUOTE',
+    help_name_label: 'Your name or company / club',
+    help_name_placeholder: 'e.g. Sports Club Ltd or Individual',
+    help_phone_label: 'Phone or email *',
+    help_issue_label: 'What do you wish to produce or order?',
+    help_issue_placeholder: 'e.g. 200 compression tops with flatlock stitching, thermal base layer batches...',
+    help_submit: 'Send production inquiry',
+    help_call_text: 'Or reach us directly:',
+    help_sending: 'Sending inquiry...',
+    help_send_error: 'Failed to send inquiry. Please try again or reach out directly.',
+    help_success_title: 'Inquiry sent successfully!',
+    help_success_body: 'Thank you! Our production manager will contact you promptly with a quote.',
     filter_title: 'Filters',
     filter_price: 'Price',
     filter_min_price: 'From (€)',
     filter_max_price: 'To (€)',
-    filter_processor: 'Processor',
-    filter_memory: 'Memory',
-    filter_disk: 'Disk',
-    filter_operating_system: 'Operating system',
+    filter_processor: 'Fabric / Material',
+    filter_memory: 'Size / Dimension',
+    filter_disk: 'Purpose',
+    filter_operating_system: 'Category',
     filter_condition: 'Condition',
     filter_all: 'All',
-    shop_title: 'CANMAN COMPUTERS',
-    shop_search: 'Search products, brands, or specifications...',
+    shop_title: 'RUSTON INVEST CATALOG',
+    shop_search: 'Search thermal base layers, sportswear, textiles...',
 
     // Sections
-    sec_services_badge: 'CORE SERVICES',
-    sec_services_title: 'All IT Services & Computer Repairs in One Place',
+    sec_services_badge: 'MANUFACTURING & SUBCONTRACTING',
+    sec_services_title: 'Specialized Activewear & Textile Batch Production',
     sec_pricing_badge: 'TRANSPARENT PRICING',
-    sec_pricing_title: 'Standard Service & IT Support Price List',
-    sec_shop_badge: 'CANMAN SHOP',
-    sec_shop_title: 'Tested Computers, Components & Hardware',
-    sec_about_badge: 'ABOUT US',
-    sec_about_title: 'Canman Systems OÜ — 20+ Years of IT Expertise in Tallinn',
-    sec_contact_badge: 'GET IN TOUCH',
-    sec_contact_title: 'Visit Our Workshop or Send an Inquiry',
-  }
+    sec_pricing_title: 'Sewing Services & Manufacturing Rates',
+    sec_shop_badge: 'RUSTON SHOP',
+    sec_shop_title: 'Thermal Base Layers, Activewear, Underwear & Kitchen Sets',
+    sec_about_badge: 'ABOUT COMPANY',
+    sec_about_title: 'Ruston Invest OÜ — 25+ Years of Manufacturing Experience',
+    sec_contact_badge: 'CONTACT US',
+    sec_contact_title: 'Visit our workshop at Veerenni 29a, Tallinn or get in touch',
+  },
 };
 
-const LanguageContext = createContext<LanguageContextType>({
-  lang: 'et',
-  setLang: () => {},
-  t: (key: string) => key,
-});
+const LanguageContext = createContext<LanguageContextType | undefined>(undefined);
 
-export const LanguageProvider: React.FC<{ children: React.ReactNode }> = ({ children }) => {
-  const [lang, setLangState] = useState<Language>('et');
+export function LanguageProvider({ children }: { children: React.ReactNode }) {
+  const [lang, setLang] = useState<Language>('et');
 
   useEffect(() => {
-    try {
-      const saved = localStorage.getItem('canman_lang') as Language;
-      if (saved === 'et' || saved === 'en') {
-        setLangState(saved);
-      }
-    } catch {
-      // Ignore if localStorage unavailable
+    const saved = localStorage.getItem('ruston_lang') as Language;
+    if (saved && (saved === 'et' || saved === 'en')) {
+      setLang(saved);
     }
   }, []);
 
-  const setLang = (newLang: Language) => {
-    setLangState(newLang);
-    try {
-      localStorage.setItem('canman_lang', newLang);
-    } catch {
-      // Ignore
-    }
+  const changeLang = (l: Language) => {
+    setLang(l);
+    localStorage.setItem('ruston_lang', l);
   };
 
   const t = (key: string): string => {
-    return translations[lang]?.[key] || translations.et[key] || key;
+    return translations[lang]?.[key] || translations['et']?.[key] || key;
   };
 
   return (
-    <LanguageContext.Provider value={{ lang, setLang, t }}>
+    <LanguageContext.Provider value={{ lang, setLang: changeLang, t }}>
       {children}
     </LanguageContext.Provider>
   );
-};
+}
 
-export const useLanguage = () => useContext(LanguageContext);
+export function useLanguage() {
+  const context = useContext(LanguageContext);
+  if (!context) {
+    throw new Error('useLanguage must be used within a LanguageProvider');
+  }
+  return context;
+}

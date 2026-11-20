@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <rect width="400" height="400" rx="20" fill="#f8fafc"/>
+  <!-- Potholder 1 -->
+  <rect x="70" y="100" width="160" height="160" rx="16" fill="#0f172a" stroke="#334155" stroke-width="4"/>
+  <circle cx="150" cy="180" r="45" fill="#ffffff"/>
+  <circle cx="150" cy="180" r="18" fill="#0f172a"/>
+  <path d="M 70 100 Q 50 80 70 65 Q 90 80 70 100" fill="none" stroke="#0f172a" stroke-width="4"/>
+  <!-- Potholder 2 -->
+  <rect x="170" y="180" width="160" height="160" rx="16" fill="#ffffff" stroke="#0f172a" stroke-width="4"/>
+  <circle cx="250" cy="260" r="45" fill="#0f172a"/>
+  <circle cx="250" cy="260" r="18" fill="#ffffff"/>
+  <path d="M 170 180 Q 150 160 170 145 Q 190 160 170 180" fill="none" stroke="#0f172a" stroke-width="4"/>
+  <text x="200" y="380" text-anchor="middle" font-family="sans-serif" font-weight="700" font-size="14" fill="#0f172a">Monokroomne Lillemuster Pajalapid</text>
+</svg>

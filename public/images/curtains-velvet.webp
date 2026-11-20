@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <rect width="400" height="400" rx="20" fill="#fdf2f8"/>
+  <line x1="70" y1="90" x2="330" y2="90" stroke="#831843" stroke-width="6"/>
+  <path d="M 90 90 Q 140 200 120 310 L 80 310 L 80 90 Z" fill="#9d174d" stroke="#831843" stroke-width="3"/>
+  <path d="M 310 90 Q 260 200 280 310 L 320 310 L 320 90 Z" fill="#9d174d" stroke="#831843" stroke-width="3"/>
+  <text x="200" y="360" text-anchor="middle" font-family="sans-serif" font-weight="700" font-size="14" fill="#831843">Sametised Külgkardinad</text>
+</svg>

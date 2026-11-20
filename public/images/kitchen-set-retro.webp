@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <rect width="400" height="400" rx="20" fill="#fefce8"/>
+  <!-- Mitt -->
+  <path d="M 120 330 L 120 220 C 120 180 150 140 180 130 C 205 120 230 140 235 170 C 255 170 270 190 270 215 C 270 230 255 245 235 245 L 235 330 Z" fill="#d97706" stroke="#b45309" stroke-width="4"/>
+  <rect x="110" y="320" width="135" height="30" rx="8" fill="#fef08a" stroke="#b45309" stroke-width="3"/>
+  <!-- Retro triangles & geometric shapes -->
+  <polygon points="170,160 195,160 182,185" fill="#1e3a8a"/>
+  <polygon points="190,190 215,190 202,215" fill="#047857"/>
+  <polygon points="160,200 185,200 172,225" fill="#fef08a"/>
+  <!-- Potholder -->
+  <rect x="230" y="220" width="130" height="130" rx="14" fill="#1e3a8a" stroke="#0f172a" stroke-width="4"/>
+  <polygon points="270,250 320,250 295,300" fill="#f59e0b"/>
+  <polygon points="270,305 320,305 295,255" fill="#10b981" opacity="0.8"/>
+  <text x="200" y="380" text-anchor="middle" font-family="sans-serif" font-weight="700" font-size="14" fill="#78350f">Retro Geomeetria Komplekt</text>
+</svg>

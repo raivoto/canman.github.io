@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <rect width="400" height="400" rx="20" fill="#fafaf9"/>
+  <!-- Sewing Machine Icon -->
+  <path d="M 100 240 L 300 240 L 300 220 L 260 220 L 260 140 L 150 140 L 150 170 L 170 170 L 170 200 L 165 200 L 165 220 L 100 220 Z" fill="#44403c" stroke="#292524" stroke-width="4"/>
+  <line x1="167" y1="200" x2="167" y2="230" stroke="#f59e0b" stroke-width="3"/>
+  <circle cx="280" cy="180" r="20" fill="#78716c"/>
+  <text x="200" y="340" text-anchor="middle" font-family="sans-serif" font-weight="700" font-size="14" fill="#292524">Seeriaõmblus & Allhange</text>
+</svg>

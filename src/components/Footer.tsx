@@ -2,8 +2,7 @@
 
 import React from 'react';
 import {
-  Wrench,
-  Bot,
+  Scissors,
   MapPin,
   Phone,
   Mail,
@@ -11,9 +10,8 @@ import {
   ShieldCheck,
   ChevronRight,
   Sparkles,
-  Server,
-  Cpu,
-  Laptop
+  ShoppingBag,
+  Briefcase
 } from 'lucide-react';
 
 interface FooterProps {
@@ -32,171 +30,149 @@ export const Footer: React.FC<FooterProps> = ({ onOpenServicesModal, onServicesO
   };
 
   return (
-    <footer className="bg-slate-950 text-slate-300 border-t border-slate-800 relative overflow-hidden mt-16">
-      {/* Subtle tech background accents */}
-      <div className="absolute inset-0 pointer-events-none opacity-5">
-        <svg className="w-full h-full" xmlns="http://www.w3.org/2000/svg">
-          <pattern id="footer-grid" width="60" height="60" patternUnits="userSpaceOnUse">
-            <path d="M 60 0 L 0 0 0 60" fill="none" stroke="#38bdf8" strokeWidth="0.5" />
-          </pattern>
-          <rect width="100%" height="100%" fill="url(#footer-grid)" />
-        </svg>
-      </div>
-
+    <footer className="bg-stone-950 text-stone-300 border-t border-stone-800 relative overflow-hidden mt-16">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 py-12 relative z-10">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
           {/* Col 1: About & Identity */}
           <div className="space-y-4">
             <div className="flex items-center gap-2">
-              <div className="w-8 h-8 rounded-lg bg-gradient-to-br from-cyan-500 to-blue-600 flex items-center justify-center text-white">
-                <Bot className="w-4 h-4" />
+              <div className="w-8 h-8 rounded-lg bg-gradient-to-br from-amber-600 to-amber-800 flex items-center justify-center text-white">
+                <Scissors className="w-4 h-4 text-amber-100" />
               </div>
-              <span className="font-extrabold text-lg tracking-wider canman-logo-shift">CANMAN</span>
-              <span className="text-[10px] font-bold px-2 py-0.5 rounded-full bg-cyan-500/20 text-cyan-300 border border-cyan-500/30">
-                IT & AI
+              <span className="font-extrabold text-lg tracking-wider text-amber-50">RUSTON INVEST</span>
+              <span className="text-[10px] font-bold px-2 py-0.5 rounded-full bg-amber-500/20 text-amber-300 border border-amber-500/30">
+                Õmblusfirma
               </span>
             </div>
-            <p className="text-xs text-slate-400 leading-relaxed">
-              Professionaalsed IT-teenused, arvutite ja sülearvutite remont ning äriklientide IT-haldus Tallinnas ja Harjumaal. Usaldusväärne riistvara diagnostika ja kontrollitud garantiiga tehnika.
+            <p className="text-xs text-stone-400 leading-relaxed">
+              Professionaalne trikoo-, soojapesu ja spordirõivaste tootmine, flatlock lameõmbluste alltöövõtt, põhjamaises stiilis köögikomplektid ja kodutekstiilid ettevõtetele ning eraisikutele.
             </p>
-            <div className="pt-2 text-xs text-slate-400 space-y-1">
-              <div><strong className="text-slate-200">Canman Systems OÜ</strong></div>
-              <div>Reg. nr: 12147369</div>
-              <div>KMKR: EE101478366</div>
-              <div>Pank: LHV EE517700771001586069</div>
+            <div className="pt-2 text-xs text-stone-400 space-y-1">
+              <div><strong className="text-stone-200">Ruston Invest OÜ</strong></div>
+              <div>Reg. kood: 10618149</div>
+              <div>Aadress: Veerenni tn 29a, Tallinn</div>
+              <div>E-post: info@rustoninvest.eu</div>
             </div>
           </div>
 
-          {/* Col 2: IT Services */}
+          {/* Col 2: Services */}
           <div>
             <h4 className="text-white font-bold text-sm mb-4 flex items-center gap-2">
-              <Wrench className="w-4 h-4 text-cyan-400" />
-              <span>IT-Teenused</span>
+              <Scissors className="w-4 h-4 text-amber-400" />
+              <span>Õmblusteenused</span>
             </h4>
-            <ul className="space-y-2 text-xs text-slate-400">
+            <ul className="space-y-2 text-xs text-stone-400">
               <li>
-                <button onClick={() => scrollTo('teenused')} className="hover:text-cyan-400 transition flex items-center gap-1.5">
-                  <ChevronRight className="w-3 h-3 text-cyan-500" />
-                  Arvutite ja sülearvutite kiirremont
+                <button onClick={() => scrollTo('teenused')} className="hover:text-amber-400 transition flex items-center gap-1.5">
+                  <ChevronRight className="w-3 h-3 text-amber-500" />
+                  Allhanketööd ja seeriatootmine
                 </button>
               </li>
               <li>
-                <button onClick={() => scrollTo('arikliendile')} className="hover:text-cyan-400 transition flex items-center gap-1.5">
-                  <ChevronRight className="w-3 h-3 text-cyan-500" />
-                  Äriklindi IT-haldus ja lepinguline tugi
+                <button onClick={() => scrollTo('teenused')} className="hover:text-amber-400 transition flex items-center gap-1.5">
+                  <ChevronRight className="w-3 h-3 text-amber-500" />
+                  Erimõõdus voodipesu õmblus
                 </button>
               </li>
               <li>
-                <button onClick={() => scrollTo('teenused')} className="hover:text-cyan-400 transition flex items-center gap-1.5">
-                  <ChevronRight className="w-3 h-3 text-cyan-500" />
-                  Tehniku väljakutsed Tallinnas & Harjumaal
+                <button onClick={() => scrollTo('teenused')} className="hover:text-amber-400 transition flex items-center gap-1.5">
+                  <ChevronRight className="w-3 h-3 text-amber-500" />
+                  Kardinate õmblemine ja palistus
                 </button>
               </li>
               <li>
-                <button onClick={() => scrollTo('teenused')} className="hover:text-cyan-400 transition flex items-center gap-1.5">
-                  <ChevronRight className="w-3 h-3 text-cyan-500" />
-                  Andmete taastamine ja varunduslahendused
+                <button onClick={() => scrollTo('teenused')} className="hover:text-amber-400 transition flex items-center gap-1.5">
+                  <ChevronRight className="w-3 h-3 text-amber-500" />
+                  Tolmukottide hulgitellimused
                 </button>
               </li>
               <li>
-                <button onClick={() => scrollTo('teenused')} className="hover:text-cyan-400 transition flex items-center gap-1.5">
-                  <ChevronRight className="w-3 h-3 text-cyan-500" />
-                  Tolmust puhastus ja termopasta vahetus
-                </button>
-              </li>
-              <li>
-                <button onClick={() => scrollTo('teenused')} className="hover:text-cyan-400 transition flex items-center gap-1.5">
-                  <ChevronRight className="w-3 h-3 text-cyan-500" />
-                  AI ja töövoogude moderniseerimine
+                <button onClick={() => scrollTo('teenused')} className="hover:text-amber-400 transition flex items-center gap-1.5">
+                  <ChevronRight className="w-3 h-3 text-amber-500" />
+                  Mööblikatete ja patjade valmistamine
                 </button>
               </li>
             </ul>
           </div>
 
-          {/* Col 3: Quick Navigation */}
+          {/* Col 3: Products */}
           <div>
             <h4 className="text-white font-bold text-sm mb-4 flex items-center gap-2">
-              <Sparkles className="w-4 h-4 text-cyan-400" />
-              <span>Kiirviited</span>
+              <ShoppingBag className="w-4 h-4 text-amber-400" />
+              <span>Tooted & Tekstiilid</span>
             </h4>
-            <ul className="space-y-2 text-xs text-slate-400">
+            <ul className="space-y-2 text-xs text-stone-400">
               <li>
-                <button onClick={() => scrollTo('pood')} className="hover:text-cyan-400 transition flex items-center gap-1.5">
-                  <ChevronRight className="w-3 h-3 text-slate-600" />
-                  E-Pood (Lauaarvutid, Sülearvutid)
+                <button onClick={() => scrollTo('pood')} className="hover:text-amber-400 transition flex items-center gap-1.5">
+                  <ChevronRight className="w-3 h-3 text-amber-500" />
+                  Pajalapid & Ahjukindad (Nordic disain)
                 </button>
               </li>
               <li>
-                <button onClick={() => scrollTo('pood')} className="hover:text-cyan-400 transition flex items-center gap-1.5">
-                  <ChevronRight className="w-3 h-3 text-slate-600" />
-                  Arvutikomponendid ja varuosad
+                <button onClick={() => scrollTo('pood')} className="hover:text-amber-400 transition flex items-center gap-1.5">
+                  <ChevronRight className="w-3 h-3 text-amber-500" />
+                  Premium satiin voodipesukomplektid
                 </button>
               </li>
               <li>
-                <button onClick={() => scrollTo('hinnakiri')} className="hover:text-cyan-400 transition flex items-center gap-1.5">
-                  <ChevronRight className="w-3 h-3 text-slate-600" />
-                  Teenuste ja remondi hinnakiri
+                <button onClick={() => scrollTo('pood')} className="hover:text-amber-400 transition flex items-center gap-1.5">
+                  <ChevronRight className="w-3 h-3 text-amber-500" />
+                  Looduslik linane voodipesu
                 </button>
               </li>
               <li>
-                <button onClick={() => scrollTo('meist')} className="hover:text-cyan-400 transition flex items-center gap-1.5">
-                  <ChevronRight className="w-3 h-3 text-slate-600" />
-                  Ettevõttest ja garantiitingimused
+                <button onClick={() => scrollTo('pood')} className="hover:text-amber-400 transition flex items-center gap-1.5">
+                  <ChevronRight className="w-3 h-3 text-amber-500" />
+                  Teflon-töötlusega peolaudlinad
                 </button>
               </li>
               <li>
-                <button onClick={() => scrollTo('kontakt')} className="hover:text-cyan-400 transition flex items-center gap-1.5">
-                  <ChevronRight className="w-3 h-3 text-slate-600" />
-                  Asukoht ja kontaktandmed
+                <button onClick={() => scrollTo('pood')} className="hover:text-amber-400 transition flex items-center gap-1.5">
+                  <ChevronRight className="w-3 h-3 text-amber-500" />
+                  Tööpõlled ja köögirätikud
                 </button>
               </li>
             </ul>
           </div>
 
-          {/* Col 4: Contacts & Workshop Info */}
-          <div className="space-y-3">
+          {/* Col 4: Contacts & Location */}
+          <div>
             <h4 className="text-white font-bold text-sm mb-4 flex items-center gap-2">
-              <MapPin className="w-4 h-4 text-cyan-400" />
-              <span>Töökoda & Kontakt</span>
+              <MapPin className="w-4 h-4 text-amber-400" />
+              <span>Kontakt & Töökoda</span>
             </h4>
-            <div className="text-xs text-slate-400 space-y-2.5">
+            <div className="space-y-3 text-xs text-stone-400">
               <p className="flex items-start gap-2">
-                <MapPin className="w-4 h-4 text-cyan-400 shrink-0 mt-0.5" />
-                <span>
-                  <strong className="text-slate-200 block">Lille 14-4, Tallinn 10614</strong>
-                  Tasuta parkimine maja ees
+                <MapPin className="w-4 h-4 text-amber-400 shrink-0 mt-0.5" />
+                <span>Veerenni tn 29a, Tallinn, Harju maakond</span>
+              </p>
+              <p className="flex items-center gap-2">
+                <Phone className="w-4 h-4 text-amber-400 shrink-0" />
+                <a href="tel:+3726556000" className="hover:text-amber-300 font-semibold">+372 655 6000</a>
+              </p>
+              <p className="flex items-center gap-2">
+                <Mail className="w-4 h-4 text-amber-400 shrink-0" />
+                <a href="mailto:info@rustoninvest.eu" className="hover:text-amber-300 font-semibold">info@rustoninvest.eu</a>
+              </p>
+              <p className="flex items-center gap-2">
+                <Clock className="w-4 h-4 text-amber-400 shrink-0" />
+                <span>E–R: 09:00 – 17:00</span>
+              </p>
+              <div className="pt-2">
+                <span className="inline-flex items-center gap-1 text-[11px] text-emerald-400 font-medium">
+                  <ShieldCheck className="w-3.5 h-3.5" />
+                  Tunnustatud Eesti tekstiilitootja
                 </span>
-              </p>
-              <p className="flex items-center gap-2">
-                <Clock className="w-4 h-4 text-cyan-400 shrink-0" />
-                <span>Avatud: E–R 10:00 – 18:00</span>
-              </p>
-              <p className="flex items-center gap-2">
-                <Phone className="w-4 h-4 text-cyan-400 shrink-0" />
-                <a href="tel:+3725652062" className="text-white font-semibold hover:text-cyan-400 transition">
-                  +372 5652 062
-                </a>
-              </p>
-              <p className="flex items-center gap-2">
-                <Mail className="w-4 h-4 text-cyan-400 shrink-0" />
-                <a href="mailto:canman.systems@gmail.com" className="hover:text-cyan-400 transition">
-                  canman.systems@gmail.com
-                </a>
-              </p>
+              </div>
             </div>
           </div>
         </div>
 
-        {/* Bottom bar */}
-        <div className="pt-8 border-t border-slate-800 text-xs text-slate-500 flex flex-col sm:flex-row justify-between items-center gap-4">
-          <p>© {new Date().getFullYear()} Canman Systems OÜ. Kõik õigused kaitstud. canman.eu</p>
-          <div className="flex items-center gap-4 text-slate-400">
-            <span>Tallinn, Harjumaa</span>
-            <span>•</span>
-            <span className="flex items-center gap-1 text-emerald-400">
-              <ShieldCheck className="w-3.5 h-3.5" />
-              Garanteeritud kvaliteet
-            </span>
+        {/* Bottom Copyright */}
+        <div className="border-t border-stone-800 pt-6 flex flex-col sm:flex-row items-center justify-between text-xs text-stone-500 gap-3">
+          <p>© {new Date().getFullYear()} Ruston Invest OÜ (rustoninvest.eu). Kõik õigused kaitstud.</p>
+          <div className="flex items-center gap-4 text-stone-400">
+            <span>Kvaliteetne tekstiil ja õmblustööd Tallinnas</span>
           </div>
         </div>
       </div>

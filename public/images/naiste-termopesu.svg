@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <rect width="400" height="400" rx="20" fill="#1e1b4b"/>
+  <path d="M 145 95 Q 200 115 255 95 L 315 175 L 285 195 L 255 155 L 250 210 Q 240 220 250 265 L 150 265 Q 160 220 150 210 L 145 155 L 115 195 L 85 175 Z" fill="#312e81" stroke="#ec4899" stroke-width="2"/>
+  <line x1="180" y1="110" x2="170" y2="265" stroke="#f472b6" stroke-dasharray="4,2" stroke-width="2"/>
+  <line x1="220" y1="110" x2="230" y2="265" stroke="#f472b6" stroke-dasharray="4,2" stroke-width="2"/>
+  <path d="M 152 280 L 248 280 L 238 370 L 208 370 L 200 310 L 192 370 L 162 370 Z" fill="#312e81" stroke="#ec4899" stroke-width="1.5"/>
+  <text x="200" y="390" text-anchor="middle" font-family="sans-serif" font-weight="bold" font-size="13" fill="#f472b6">Naiste Termopesu Komplekt</text>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <rect width="400" height="400" rx="20" fill="#f8fafc"/>
+  <rect x="110" y="90" width="120" height="230" rx="10" fill="#38bdf8" stroke="#0284c7" stroke-width="3"/>
+  <line x1="110" y1="130" x2="230" y2="130" stroke="#ffffff" stroke-width="4"/>
+  <line x1="110" y1="145" x2="230" y2="145" stroke="#ffffff" stroke-width="2"/>
+  <rect x="170" y="110" width="120" height="230" rx="10" fill="#0284c7" stroke="#0369a1" stroke-width="3"/>
+  <line x1="170" y1="150" x2="290" y2="150" stroke="#bae6fd" stroke-width="4"/>
+  <text x="200" y="380" text-anchor="middle" font-family="sans-serif" font-weight="700" font-size="14" fill="#0c4a6e">Disainmustriga Köögirätikud</text>
+</svg>

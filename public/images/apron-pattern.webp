@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <rect width="400" height="400" rx="20" fill="#fdf4ff"/>
+  <path d="M 150 90 L 250 90 L 250 140 L 310 200 L 270 340 L 130 340 L 90 200 L 150 140 Z" fill="#c026d3" stroke="#a21caf" stroke-width="4"/>
+  <circle cx="200" cy="180" r="16" fill="#fdf4ff"/>
+  <circle cx="160" cy="270" r="22" fill="#fdf4ff"/>
+  <circle cx="240" cy="270" r="22" fill="#fdf4ff"/>
+  <rect x="155" y="240" width="90" height="70" rx="6" fill="#f0abfc" stroke="#a21caf" stroke-width="2"/>
+  <path d="M 175 90 C 175 45 225 45 225 90" fill="none" stroke="#a21caf" stroke-width="4"/>
+  <text x="200" y="380" text-anchor="middle" font-family="sans-serif" font-weight="700" font-size="14" fill="#701a75">Põhjamaine Mustriline Rinnapõll</text>
+</svg>

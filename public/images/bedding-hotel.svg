@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <rect width="400" height="400" rx="20" fill="#fafaf9"/>
+  <rect x="80" y="130" width="240" height="180" rx="10" fill="#ffffff" stroke="#d6d3d1" stroke-width="4"/>
+  <line x1="120" y1="130" x2="120" y2="310" stroke="#e7e5e4" stroke-width="12"/>
+  <line x1="160" y1="130" x2="160" y2="310" stroke="#e7e5e4" stroke-width="12"/>
+  <line x1="200" y1="130" x2="200" y2="310" stroke="#e7e5e4" stroke-width="12"/>
+  <line x1="240" y1="130" x2="240" y2="310" stroke="#e7e5e4" stroke-width="12"/>
+  <line x1="280" y1="130" x2="280" y2="310" stroke="#e7e5e4" stroke-width="12"/>
+  <rect x="100" y="70" width="95" height="70" rx="8" fill="#ffffff" stroke="#d6d3d1" stroke-width="3"/>
+  <rect x="205" y="70" width="95" height="70" rx="8" fill="#ffffff" stroke="#d6d3d1" stroke-width="3"/>
+  <text x="200" y="360" text-anchor="middle" font-family="sans-serif" font-weight="700" font-size="14" fill="#44403c">Hotelli Triipsatiin Voodipesu</text>
+</svg>

@@ -1,27 +1,31 @@
-// AUTO - ära muuda käsitsi, genereeritakse XLS-ist
-import cpu from './products/lauarvuti-osad-kasut/protsessor-pc.json';
-import combo from './products/lauarvuti-osad-kasut/combo.json';
-import emaplaat from './products/lauarvuti-osad-kasut/emaplaat.json';
-import ram from './products/lauarvuti-osad-kasut/m-lu-dimm.json';
-import monitorid from './products/monitorid/monitorid-22-25.json';
-import laserprinter from './products/printerid-toonerid/laserprinter.json';
-import toonerLaser from './products/printerid-toonerid/tooner-laserprindile.json';
-import toonerid from './products/printerid-toonerid/toonerid-tindid.json';
-import used3 from './products/desktop-kasutatud/used-3-gen.json';
-import used2 from './products/desktop-kasutatud/used-2-gen.json';
-import used4 from './products/desktop-kasutatud/used-4-gen.json';
-import used7 from './products/desktop-kasutatud/used-7-gen.json';
-import used6 from './products/desktop-kasutatud/used-6-gen.json';
-import laptop14 from './products/laptops/laptop-14.json';
-import laptop14a from './products/laptops-used/laptop-14.json';
-import laptop1213 from './products/laptops-used/laptop-12-13-used.json';
-import laptop15 from './products/laptops-used/laptop-15-used.json';
-import laptop14used from './products/laptops-used/laptop-14-used.json';
+import voodipesu from './products/kodutekstiil/voodipesukomplektid.json';
+import linadPadjapuurid from './products/kodutekstiil/linad-ja-padjapuurid.json';
+import laudlinad from './products/kodutekstiil/laudlinad-ja-koogitekstiil.json';
+import koogikomplektid from './products/koogitekstiil/koogikomplektid.json';
+import polledRatikud from './products/koogitekstiil/polled-ja-ratikud.json';
+import allhange from './products/oemblusteenused/seeriatootmine-ja-allhange.json';
+import eritellimus from './products/oemblusteenused/eritellimusoomblus.json';
+import tolmukotid from './products/oemblusteenused/tolmukotid-hulgi.json';
+import kulgkardinad from './products/kardinad/kulgkardinad.json';
+import tullkardinad from './products/kardinad/tullkardinad.json';
+import soePesu from './products/soe-ja-trikoopesu/soe-pesu.json';
+import trikoopesu from './products/soe-ja-trikoopesu/trikoopesu.json';
+import kompressioon from './products/spordiroivad/kompressioon-ja-jooks.json';
+import treeningriided from './products/spordiroivad/treeningriided.json';
 
 export const allProducts = [
-  ...cpu, ...combo, ...emaplaat, ...ram,
-  ...monitorid,
-  ...laserprinter, ...toonerLaser, ...toonerid,
-  ...used3, ...used2, ...used4, ...used7, ...used6,
-  ...laptop14, ...laptop14a, ...laptop1213, ...laptop15, ...laptop14used
+  ...soePesu,
+  ...trikoopesu,
+  ...kompressioon,
+  ...treeningriided,
+  ...koogikomplektid,
+  ...polledRatikud,
+  ...voodipesu,
+  ...linadPadjapuurid,
+  ...laudlinad,
+  ...kulgkardinad,
+  ...tullkardinad,
+  ...allhange,
+  ...eritellimus,
+  ...tolmukotid,
 ] as any[];

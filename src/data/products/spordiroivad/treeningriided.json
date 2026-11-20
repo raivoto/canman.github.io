@@ -1,0 +1,26 @@
+[
+  {
+    "id": "sport-03",
+    "sku": "RI-TR-01",
+    "title": "Treeningretuusid High-Waist (Aktiivrõivad)",
+    "name": "Treeningretuusid High-Waist (Aktiivrõivad)",
+    "slug": "treeningretuusid-high-waist",
+    "brand": "Ruston Sport",
+    "price": 36.0,
+    "regularPrice": 45.0,
+    "category": "Spordirõivad & Aktiivrõivad",
+    "categories": "Spordirõivad & Aktiivrõivad>Treeningriided & Retuusid",
+    "categorySlug": "spordiroivad/treeningriided",
+    "categoryL1": "Spordirõivad & Aktiivrõivad",
+    "topCategory": "Spordirõivad & Aktiivrõivad",
+    "categoryL2": "Treeningriided & Retuusid",
+    "subCategory": "Treeningriided & Retuusid",
+    "image": "/images/spordi-retuusid.webp",
+    "images": ["/images/spordi-retuusid.webp"],
+    "stock": 25,
+    "condition": "Uus",
+    "imageUrl": "/images/spordi-retuusid.webp",
+    "shortSpec": "Kõrge topeltvöökoht • Squat-proof mitte-läbipaistev kangas • Flatlock õmblused",
+    "description": "Ergonoomilise lõikega naiste treeningretuusid jõusaali, joogasse või jooksurajale. Eriti tihe ja vastupidav elastaansegu kangas, mis hoiab figuuri ja püsib kindlalt paigal."
+  }
+]

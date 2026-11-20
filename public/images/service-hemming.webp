@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <rect width="400" height="400" rx="20" fill="#f0fdf4"/>
+  <!-- Trousers hem -->
+  <path d="M 120 100 L 180 100 L 190 280 L 130 280 Z" fill="#0284c7" stroke="#0369a1" stroke-width="3"/>
+  <path d="M 220 100 L 280 100 L 270 280 L 210 280 Z" fill="#0284c7" stroke="#0369a1" stroke-width="3"/>
+  <!-- Scissors -->
+  <circle cx="270" cy="230" r="15" fill="none" stroke="#e11d48" stroke-width="4"/>
+  <circle cx="290" cy="250" r="15" fill="none" stroke="#e11d48" stroke-width="4"/>
+  <line x1="260" y1="220" x2="210" y2="180" stroke="#e11d48" stroke-width="4"/>
+  <line x1="280" y1="240" x2="200" y2="210" stroke="#e11d48" stroke-width="4"/>
+  <text x="200" y="340" text-anchor="middle" font-family="sans-serif" font-weight="700" font-size="14" fill="#047857">Pükste Lühendamine & Parandus</text>
+</svg>

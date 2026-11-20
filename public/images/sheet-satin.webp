@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <rect width="400" height="400" rx="20" fill="#fdf2f8"/>
+  <rect x="90" y="130" width="220" height="150" rx="16" fill="#db2777" stroke="#be185d" stroke-width="4"/>
+  <path d="M 90 200 Q 200 170 310 200 L 310 280 L 90 280 Z" fill="#f472b6"/>
+  <text x="200" y="340" text-anchor="middle" font-family="sans-serif" font-weight="700" font-size="14" fill="#9d174d">Satiinist Voodilina</text>
+</svg>
