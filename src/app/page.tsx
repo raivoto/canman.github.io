@@ -286,7 +286,7 @@ export default function Home() {
                       {t('help_success_body')}
                     </p>
                     <a
-                      href="tel:+3725652062"
+                      href="tel:+372 5652062"
                       className="inline-flex items-center gap-2 text-amber-400 font-bold text-xs hover:underline mt-2"
                     >
                       <Phone className="w-3.5 h-3.5" />
