@@ -717,11 +717,11 @@ export default function Home() {
 
               <div className="pt-4 flex flex-wrap gap-4">
                 <a
-                  href="tel:+3726556000"
+                  href="tel:+3725652062"
                   className="bg-amber-500 hover:bg-amber-400 text-stone-950 font-bold px-6 py-3 rounded-xl text-xs transition shadow-lg shadow-amber-500/20 flex items-center gap-2"
                 >
                   <Phone className="w-4 h-4" />
-                  <span>Helista: +372 655 6000</span>
+                  <span>Helista: +372 5652062</span>
                 </a>
                 <button
                   onClick={() => scrollTo('kontakt')}
@@ -1008,8 +1008,8 @@ export default function Home() {
 
                 <div className="mt-6 pt-4 border-t border-stone-800 flex items-center justify-between text-xs text-stone-400">
                   <span>Asukoht: Veerenni 29a, Tallinn</span>
-                  <a href="tel:+3726556000" className="text-amber-400 font-bold hover:underline">
-                    Tel: +372 655 6000
+                  <a href="tel:+3725652062" className="text-amber-400 font-bold hover:underline">
+                    Tel: +372 5652062
                   </a>
                 </div>
               </div>
@@ -1075,9 +1075,9 @@ export default function Home() {
                 </div>
                 <div className="pt-2">
                   <span className="block text-stone-500 mb-1">Otsene telefonikontakt:</span>
-                  <a href="tel:+3726556000" className="text-lg font-black text-amber-800 hover:underline flex items-center gap-2">
+                  <a href="tel:+3725652062" className="text-lg font-black text-amber-800 hover:underline flex items-center gap-2">
                     <Phone className="w-4 h-4" />
-                    +372 655 6000
+                    +372 5652062
                   </a>
                 </div>
               </div>

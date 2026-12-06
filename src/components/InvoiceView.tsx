@@ -70,7 +70,7 @@ export const InvoiceView: React.FC<InvoiceViewProps> = ({ order, onClose }) => {
               <div className="mt-2 space-y-0.5 text-slate-700 text-xs leading-tight">
                 <p><strong>Reg.nr.</strong> 10618149 | <strong>Õmblusettevõte</strong></p>
                 <p>Veerenni tn 29a, Tallinn, Harju maakond</p>
-                <p>Tel. +372 655 6000 | info@rustoninvest.eu</p>
+                <p>Tel. +372 5652062 | info@rustoninvest.eu</p>
                 <p className="font-bold text-amber-900">Arvelduskonto: Swedbank / LHV</p>
               </div>
             </div>
@@ -148,7 +148,7 @@ export const InvoiceView: React.FC<InvoiceViewProps> = ({ order, onClose }) => {
           </div>
 
           <div className="border-t border-slate-200 pt-4 text-center text-slate-400 text-[11px]">
-            Täname tellimuse eest! Küsimuste korral võtke ühendust info@rustoninvest.eu või tel +372 655 6000.
+            Täname tellimuse eest! Küsimuste korral võtke ühendust info@rustoninvest.eu või tel +372 5652062.
           </div>
         </div>
       </div>

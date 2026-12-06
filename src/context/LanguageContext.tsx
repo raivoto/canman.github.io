@@ -22,7 +22,7 @@ const translations: Record<Language, Record<string, string>> = {
     nav_cart: 'Korv',
     search_placeholder: 'Otsi: soe pesu, trikoopesu, spordirõivad, alltöövõtt...',
     tagline: 'TRIKOOPESU • SOE PESU • SPORDIRÕIVAD • TOOTMINE JA ALLTÖÖVÕTT',
-    phone_cta: '+372 655 6000',
+    phone_cta: '+372 5652062',
 
     // Hero
     hero_badge: 'TRIKOO-, SOOJA PESU JA SPORDIRÕIVASTE TOOTMINE & ALLTÖÖVÕTT • TALLINN',
@@ -91,7 +91,7 @@ const translations: Record<Language, Record<string, string>> = {
     nav_cart: 'Cart',
     search_placeholder: 'Search: thermal underwear, activewear, contract manufacturing...',
     tagline: 'THERMAL UNDERWEAR • ACTIVEWEAR • CONTRACT SEWING & PRODUCTION',
-    phone_cta: '+372 655 6000',
+    phone_cta: '+372 5652062',
 
     // Hero
     hero_badge: 'ACTIVEWEAR, THERMAL BASE LAYERS & CONTRACT SEWING • TALLINN, ESTONIA',

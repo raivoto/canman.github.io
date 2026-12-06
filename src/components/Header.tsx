@@ -146,7 +146,7 @@ export function Header() {
           <div className="flex items-center gap-2 sm:gap-3">
             {/* Direct Phone Link */}
             <a
-              href="tel:+3726556000"
+              href="tel:+3725652062"
               className="hidden sm:flex items-center gap-1.5 text-xs font-semibold text-stone-300 hover:text-amber-300 transition py-1.5 px-2.5 rounded-lg hover:bg-stone-800 border border-stone-800"
             >
               <Phone className="w-3.5 h-3.5 text-amber-400" />

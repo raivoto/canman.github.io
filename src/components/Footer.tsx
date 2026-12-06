@@ -148,7 +148,7 @@ export const Footer: React.FC<FooterProps> = ({ onOpenServicesModal, onServicesO
               </p>
               <p className="flex items-center gap-2">
                 <Phone className="w-4 h-4 text-amber-400 shrink-0" />
-                <a href="tel:+3726556000" className="hover:text-amber-300 font-semibold">+372 655 6000</a>
+                <a href="tel:+3725652062" className="hover:text-amber-300 font-semibold">+372 5652062</a>
               </p>
               <p className="flex items-center gap-2">
                 <Mail className="w-4 h-4 text-amber-400 shrink-0" />

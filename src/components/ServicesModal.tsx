@@ -50,11 +50,11 @@ export const ServicesModal: React.FC<ServicesModalProps> = ({ isOpen, onClose })
             </div>
             <div className="flex flex-col gap-1.5 w-full md:w-auto">
               <a
-                href="tel:+3726556000"
+                href="tel:+3725652062"
                 className="bg-amber-700 hover:bg-amber-800 text-white font-bold px-4 py-2 rounded-lg text-xs transition text-center flex items-center justify-center gap-1.5"
               >
                 <Phone className="w-4 h-4" />
-                <span>Helista: +372 655 6000</span>
+                <span>Helista: +372 5652062</span>
               </a>
               <a
                 href="mailto:info@rustoninvest.eu"
