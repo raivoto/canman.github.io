@@ -286,11 +286,11 @@ export default function Home() {
                       {t('help_success_body')}
                     </p>
                     <a
-                      href="tel:+3726556000"
+                      href="tel:+3725652062"
                       className="inline-flex items-center gap-2 text-amber-400 font-bold text-xs hover:underline mt-2"
                     >
                       <Phone className="w-3.5 h-3.5" />
-                      <span>Helista: +372 655 6000</span>
+                      <span>Helista: +372 5652062</span>
                     </a>
                   </div>
                 ) : (
@@ -352,9 +352,9 @@ export default function Home() {
 
                     <div className="flex items-center justify-between text-[11px] text-stone-400 pt-2">
                       <span>{t('help_call_text')}</span>
-                      <a href="tel:+3726556000" className="text-amber-400 font-bold hover:underline flex items-center gap-1">
+                      <a href="tel:+3725652062" className="text-amber-400 font-bold hover:underline flex items-center gap-1">
                         <Phone className="w-3 h-3" />
-                        +372 655 6000
+                        +372 5652062
                       </a>
                     </div>
                   </form>
